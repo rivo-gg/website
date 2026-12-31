@@ -11,20 +11,20 @@ export default function Page() {
 			<section className="flex w-full max-w-7xl flex-col gap-6 text-lg text-foreground/80">
 				<div className="mb-3">
 					<h1 className="mb-2">Terms of Service</h1>
-					<span className="text-base">Last updated and effective: August 28, 2026</span>
+					<span className="text-base">Last updated and effective: December 31, 2026</span>
 				</div>
 				<div className="flex flex-col gap-4">
 					<h4>Agreement to Terms</h4>
 					<span>
 						These terms of service (the &quot;Terms&quot;) govern your access to and use of the services provided by
 						Rivo (&quot;Rivo&quot;, the &quot;Company&quot;, &quot;we&quot;, &quot;us&quot;, or &quot;our&quot;),
-						including the Rivo Discord bot (the &quot;Bot&quot;) and the &quot;Truth or Dare&quot; mobile application
-						(the &quot;App&quot;), together with our related websites, content, and features (collectively, the
-						&quot;Services&quot;). References in these Terms to the &quot;Site&quot;, the &quot;Services&quot;, or the
-						&quot;Marketplace Offerings&quot; apply to all of the Services, including the Bot and the App, unless the
-						context clearly relates to a single product. By using any of the Services, you agree to be bound by these
-						Terms and any additional terms that may be provided by the Company. If you do not agree to these Terms, you
-						may not use the Services.
+						including the Rivo Discord bot (the &quot;Bot&quot;) and the &quot;Truth or Dare&quot; and &quot;Act as
+						If&quot; mobile applications (each an &quot;App&quot;), together with our related websites, content, and
+						features (collectively, the &quot;Services&quot;). References in these Terms to the &quot;Site&quot;, the
+						&quot;Services&quot;, or the &quot;Marketplace Offerings&quot; apply to all of the Services, including the
+						Bot and the App, unless the context clearly relates to a single product. By using any of the Services, you
+						agree to be bound by these Terms and any additional terms that may be provided by the Company. If you do not
+						agree to these Terms, you may not use the Services.
 					</span>
 					<span>
 						The Bot is a bot for the chat and social platform &quot;Discord&quot; (accessible at{" "}
@@ -42,8 +42,8 @@ export default function Page() {
 					</span>
 					<span>
 						The App is a mobile application published by the Company through third-party app stores (such as the Apple
-						App Store and Google Play). Your download and use of the App is also subject to the terms, policies, and
-						age ratings of the applicable app store.
+						App Store and Google Play). Your download and use of the App is also subject to the terms, policies, and age
+						ratings of the applicable app store.
 					</span>
 				</div>
 				<div className="flex flex-col gap-4">
@@ -82,8 +82,8 @@ export default function Page() {
 				<div className="flex flex-col gap-4">
 					<h4>2.2 App Subscription</h4>
 					<span>
-						The App may offer auto-renewable subscriptions, including weekly and yearly options, that unlock Truth or
-						Dare Pro features. Purchases are processed by the app store through which you obtain the App
+						The App may offer auto-renewable subscriptions, including weekly and yearly options, that unlock the Pro
+						features of that App. Purchases are processed by the app store through which you obtain the App
 						(&quot;Store&quot;), not directly by Rivo. By confirming a purchase, you authorise the Store to charge your
 						Store account at the price and frequency shown before purchase.
 					</span>
@@ -239,9 +239,9 @@ export default function Page() {
 						warranties of any kind, express or implied, including but not limited to warranties of merchantability,
 						fitness for a particular purpose, and non-infringement. The Company does not guarantee that the Services
 						will be available at all times or that they will be error-free. To the maximum extent permitted by
-						applicable law, in no event shall we be liable for any damages arising from the use of the Services. Where
-						a Service requires permissions to function (for example, Discord permissions for the Bot), it is
-						recommended to grant only the permissions required.
+						applicable law, in no event shall we be liable for any damages arising from the use of the Services. Where a
+						Service requires permissions to function (for example, Discord permissions for the Bot), it is recommended
+						to grant only the permissions required.
 					</span>
 				</div>
 				<div className="flex flex-col gap-4">
@@ -249,22 +249,22 @@ export default function Page() {
 					<span>
 						To the maximum extent permitted by applicable law, the Company will not be liable to you or any third party
 						for any damages arising out of or in connection with your use of the Services, including but not limited to
-						direct, indirect, incidental, consequential, and punitive damages. Nothing in these Terms excludes or
-						limits any liability that cannot be excluded or limited under applicable law, including liability for death
-						or personal injury caused by our negligence and liability for intent or gross negligence.
+						direct, indirect, incidental, consequential, and punitive damages. Nothing in these Terms excludes or limits
+						any liability that cannot be excluded or limited under applicable law, including liability for death or
+						personal injury caused by our negligence and liability for intent or gross negligence.
 					</span>
 				</div>
 				<div className="flex flex-col gap-4">
-					<h4>13. Truth or Dare App Safety and Assumption of Risk</h4>
+					<h4>13. App Safety and Assumption of Risk</h4>
 					<span>
-						This section applies to the &quot;Truth or Dare&quot; mobile application provided by Rivo (the
-						&quot;App&quot;), which offers party-game prompts, including &quot;truth&quot; questions and
-						&quot;dare&quot; challenges.
+						This section applies to the &quot;Truth or Dare&quot; and &quot;Act as If&quot; mobile applications provided
+						by Rivo (each an &quot;App&quot;), which offer party-game prompts, including &quot;truth&quot; questions,
+						&quot;dare&quot; challenges, and scenes to act out.
 					</span>
 					<span>
-						1. The App provides entertainment prompts only. All dares and other prompts are suggestions, and
-						participation is entirely voluntary. You may skip, decline, or end any prompt at any time, and you are
-						never required to perform a dare.
+						1. The App provides entertainment prompts only. All dares, acting scenes, and other prompts are suggestions,
+						and participation is entirely voluntary. You may skip, decline, or end any prompt at any time, and you are
+						never required to perform a dare or a scene.
 					</span>
 					<span>
 						2. You are solely responsible for deciding whether a given prompt is safe, appropriate, and legal for you
@@ -275,10 +275,10 @@ export default function Page() {
 					<span>
 						3. You must not perform any prompt that would violate applicable law or endanger the health, safety, or
 						property of yourself or others. To the maximum extent permitted by applicable law, the Company accepts no
-						liability for any injury, illness, death, property damage, or other loss or harm resulting from
-						performing, attempting, or declining any prompt. This does not affect any liability that cannot be
-						excluded or limited under applicable law, and it applies in addition to, and is to be read together with,
-						the Warranty Disclaimer (Section 5) and the Limitation of Liability (Section 12) set out above.
+						liability for any injury, illness, death, property damage, or other loss or harm resulting from performing,
+						attempting, or declining any prompt. This does not affect any liability that cannot be excluded or limited
+						under applicable law, and it applies in addition to, and is to be read together with, the Warranty
+						Disclaimer (Section 5) and the Limitation of Liability (Section 12) set out above.
 					</span>
 					<span>
 						4. The App is intended for users within the age range stated on the applicable app store listing. Content

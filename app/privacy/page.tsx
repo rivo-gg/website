@@ -10,7 +10,7 @@ export default function Page() {
       <section className="flex w-full max-w-7xl flex-col gap-6 text-lg text-foreground/80">
         <h1>Privacy Policy</h1>
         <div className="flex flex-col gap-4">
-          <h2>Last updated and effective <strong>June 03, 2025</strong></h2>
+          <h2>Last updated and effective <strong>December 31, 2026</strong></h2>
           <span>
             Thank you for choosing to be part of our community at Rivo
             (&quot;we,&quot; &quot;us,&quot; or &quot;our&quot;). We are
@@ -27,7 +27,11 @@ export default function Page() {
             </span>
             <span>
               - Visit our website at{" "}
-              <a href="https://rivo.gg">https://rivo.gg</a> or{" "}
+              <a href="https://rivo.gg">https://rivo.gg</a>
+            </span>
+            <span>
+              - Use our mobile apps &quot;Act as If&quot; and &quot;Truth or
+              Dare&quot; (the &quot;Apps&quot;), or{" "}
             </span>
             <span>
               - Engage with us in other related ways — including any sales,
@@ -41,8 +45,8 @@ export default function Page() {
               that references or links to this policy.
             </span>
             <span>
-              - &quot;Services,&quot; we are referring to our Website, and other
-              related services, including any sales, marketing, or events.
+              - &quot;Services,&quot; we are referring to our Website, our Apps,
+              and other related services, including any sales, marketing, or events.
             </span>
           </div>
           <span>
@@ -299,6 +303,120 @@ export default function Page() {
               (e.g. backups etc.).
             </span>
           </div>
+        </div>
+        <div className="flex flex-col gap-4">
+          <h3>Mobile Apps: Act as If and Truth or Dare</h3>
+          <span>
+            This section explains what happens to your information when you use
+            our Apps on iOS or Android. For the Apps, it takes precedence over
+            the more general statements in the rest of this notice.
+          </span>
+          <h5>Information that stays on your device</h5>
+          <span>
+            The Apps have no user accounts, and we do not ask for your name or
+            email address. Player names, scores and settings are stored on your
+            device and are not sent to us. Deleting the App removes them, unless
+            your device restores them from its own backup. If you save or share
+            a results image, the App only passes that image to the place you
+            choose.
+          </span>
+          <h5>Advertising (Google AdMob)</h5>
+          <span>
+            The free versions of the Apps show ads through Google AdMob. Google
+            and its advertising partners may collect and process:
+          </span>
+          <div className="flex flex-col">
+            <span>
+              - Your IP address, which can be used to estimate your approximate
+              location.
+            </span>
+            <span>
+              - Device and advertising identifiers, such as the Android
+              advertising ID or, if you allow tracking on iOS, the Apple
+              advertising identifier.
+            </span>
+            <span>
+              - Information about the ads you see and how you interact with them
+              and with the App, such as app launches and taps.
+            </span>
+            <span>
+              - Diagnostic information, such as crash logs, app performance and
+              device type.
+            </span>
+          </div>
+          <span>
+            This information is used to show and measure ads, to limit how often
+            you see them and to prevent fraud. Ads may be personalised if you
+            have agreed to it where your agreement is required. Google explains
+            its own processing in{" "}
+            <a href="https://policies.google.com/technologies/partner-sites">how
+            Google uses information from sites or apps that use its services</a>
+            and in the <a href="https://policies.google.com/privacy">Google
+            Privacy Policy</a>.
+          </span>
+          <h5>Subscriptions (RevenueCat, Apple and Google)</h5>
+          <span>
+            Purchases are processed by the Apple App Store or Google Play. We
+            never receive your payment card details. We use RevenueCat to check
+            whether a subscription is active. RevenueCat receives a randomly
+            generated user ID, your purchase history for the App, and technical
+            information such as device type, operating system version, country
+            and the time the App was last used. See the{" "}
+            <a href="https://www.revenuecat.com/privacy/">RevenueCat Privacy
+            Policy</a>.
+          </span>
+          <h5>App usage and updates (Expo)</h5>
+          <span>
+            We use services from Expo to count app launches and to deliver
+            updates. When the App starts, Expo may receive a randomly generated
+            installation ID, the App version, the operating system version and
+            your IP address. See the <a href="https://expo.dev/privacy">Expo
+            Privacy Policy</a>.
+          </span>
+          <h5>Age checks</h5>
+          <span>
+            Some content in the Apps is for adults only. The App may ask Apple
+            or Google for the age range that you or your family have chosen to
+            share, and it asks you to confirm your age. The result is used on
+            your device to decide whether that content can be opened, and it is
+            not sent to us or used for advertising.
+          </span>
+          <h5>Legal bases and your choices</h5>
+          <span>
+            Where the GDPR or similar laws apply, we rely on your consent for
+            personalised ads and for storing or reading advertising information
+            on your device, on the performance of our contract with you for
+            subscriptions, and on our legitimate interest in keeping the Apps
+            working and secure for diagnostics and usage counts. You can make
+            these choices at any time:
+          </span>
+          <div className="flex flex-col">
+            <span>
+              - In the European Economic Area, the United Kingdom and
+              Switzerland, the App asks for your consent through a Google
+              message. In Act as If, you can change your answer in the ad
+              privacy options in the settings. In Truth or Dare, you can reset
+              it by deleting and reinstalling the App.
+            </span>
+            <span>
+              - On iOS, you can allow or refuse tracking when asked, and change
+              this later in the iOS settings under Privacy &amp; Security,
+              Tracking.
+            </span>
+            <span>
+              - On Android, you can delete or reset your advertising ID in the
+              Google settings of your device.
+            </span>
+            <span>- A Pro subscription removes the ads from the Apps.</span>
+          </div>
+          <span>
+            The providers named above may process information outside your
+            country, including in the United States, and keep it for as long as
+            their own policies describe. To request access to or deletion of
+            information connected with your use of the Apps, email us at{" "}
+            <a href="mailto:dominik@rivo.gg">dominik@rivo.gg</a>. You also have
+            the right to complain to your local data protection authority.
+          </span>
         </div>
         <div className="flex flex-col gap-4">
           <h3>Do we make updates to this notice?</h3>
